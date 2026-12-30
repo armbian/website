@@ -31,5 +31,16 @@
       "provision_rel": "radxa-dragon-q8b/provision_ufs31_lun0_only.xml",
       "edl_entry": "button"
     }
+  },
+  {
+    "slug": "radxa-airbox-q900",
+    "soc": "QCS9075",
+    "qdl": {
+      "family": "Lemans",
+      "storage": "ufs",
+      "loader_rel": null,
+      "provision_rel": null,
+      "edl_entry": "button"
+    }
   }
 ]
